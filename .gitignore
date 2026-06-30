@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+Thumbs.db
+
+# Historial y registros locales
+*.csv
+*.log
+
+# Si creas subcarpetas locales con adjuntos, no las subas
+descargas/
+adjuntos/
+temp/
